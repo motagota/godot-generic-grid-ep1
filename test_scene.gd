@@ -4,6 +4,7 @@ var grid: JESGridMap
 
 func _ready() -> void:
     grid = JESGridMap.new(40,30, Vector2(10,10))
+    grid.register_layer("debug", PrintLayer.new())
     
     
 func _draw()-> void:
@@ -17,6 +18,10 @@ func _draw()-> void:
             draw_rect(Rect2(pos,cs),c )
 
 func _input(event: InputEvent) -> void:
+    if event is InputEventMouseButton and event.pressed:
+        var coord := grid.world_to_cell(get_global_mouse_position())
+        grid.notify_changed(coord)
+        
     if event is InputEventMouseMotion:
         var coord := grid.world_to_cell( get_global_mouse_position())
         if grid.in_bounds(coord):

@@ -10,10 +10,14 @@ config_version=5
 
 [application]
 
-config/name="GenericGrid-EP1"
+config/name="GenericGrid-EP2"
 run/main_scene="uid://bwsjuuxd6w46e"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/mode=2
 
 [physics]
 
