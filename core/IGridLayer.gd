@@ -29,5 +29,5 @@ func _in_bounds(coord: GridCoord)->bool:
     
 func _notify_changed( coord : GridCoord) -> void:
     if _grid:
-        _grid.layers.noptify_cell_changed(coord)
+        _grid.layers.notify_cell_changed(coord)
     

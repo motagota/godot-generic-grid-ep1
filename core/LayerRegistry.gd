@@ -28,7 +28,7 @@ func get_layer(key:String) -> IGridLayer:
         return null
     return _layers[key]
     
-func get_layuer_or_null (key: String)->IGridLayer:
+func get_layer_or_null(key: String) -> IGridLayer:
     return _layers.get(key, null)
 
 func update_all(delta:float)->void:
